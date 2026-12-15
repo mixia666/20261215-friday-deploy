@@ -1,5 +1,7 @@
 import os
 
+# One self-contained line: the Friday deploy framed as affection, paid
+# off with the rollback-and-cold-pizza weekend every deployer recognises.
 LINE = (
     "Deploying on Friday is my love language: nothing bonds a team "
     "like a 2 a.m. rollback and one shared cold pizza."
